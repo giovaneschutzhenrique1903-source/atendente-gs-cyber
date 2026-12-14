@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Atendente GS Cyber</title>
+</head>
+<body>
+<h1>GS Cyber</h1>
+<p>Olá! Como posso ajudar?</p>
+<button onclick="responder()">Quanto custa um site?</button>
+<button onclick="responderApp()">Quanto custa um aplicativo?</button>
+<a href="https://wa.me/5551980654195">Falar no WhatsApp</a>
+<p id="resposta"></p>
+<p>Nunca pedimos senha nem código de confirmação.</p>
+<script>
+function responder() {
+  document.getElementById("resposta").textContent = "Site simples: R$ 500 a R$ 1.500, conforme o tamanho.";
+}
+function responderApp() {
+  document.getElementById("resposta").textContent = "Aplicativo simples: R$ 1.500 a R$ 5.000, conforme o tamanho.";
+}
+</script>
+</body>
+</html>
